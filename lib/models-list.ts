@@ -33,7 +33,7 @@ export const models: Model[] = [
     version: "2.5 Flash",
     providers: {
       google: {
-        modelName: "models/gemini-2.5-flash-preview-05-20",
+        modelName: "models/gemini-flash-latest",
         features: ["vision", "pdfs"],
       },
       openrouter: {
